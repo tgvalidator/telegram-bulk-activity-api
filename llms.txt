@@ -8,7 +8,9 @@
 - [Registration](https://tgvalidator.com/register): create an account and an API key.
 
 ## Products
-- `tg_active_batch` — Telegram Bulk Activity Check (phone number (E.164)): Registration status plus user ID, username and active days — days since each account was last seen — across a whole list. Product page: https://tgvalidator.com/products/tg_active_batch Bulk task: 1–500,000 entries, minimum billable 500.
+- `tg_active_batch` — Telegram Bulk Activity Check (phone number (E.164)): Registration status plus user ID, username and active days — days since each account was last seen — across a whole list. Product page: https://tgvalidator.com/products/tg_active Bulk task: 1–500,000 entries, minimum billable 500.
+
+Read `activedays` as days since last seen. When exact activity is hidden, 0, 7, 30 and 1000 represent approximate ranges. An empty field is unknown.
 
 ## Integration facts
 - Base URL: https://api.tgvalidator.com. Auth header: X-API-Key. Envelope: {code, msg, data}; code 0 is success.
@@ -16,4 +18,4 @@
 - GET /api/v1/balance returns data.balance_micros.
 - Read the API key from TGVALIDATOR_API_KEY; never expose it in browser code.
 
-Last reviewed: 2026-11-30.
+Last reviewed: 2026-12-14.

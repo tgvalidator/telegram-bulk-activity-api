@@ -8,11 +8,13 @@ Registration status plus user ID, username and active days — days since each a
 - **Get an API key:** https://tgvalidator.com/register?utm_source=github&utm_medium=referral&utm_campaign=tgvalidator_telegram-bulk-activity-api
 - **Pricing:** https://tgvalidator.com/pricing
 
+Read `activedays` as days since last seen. When exact activity is hidden, 0, 7, 30 and 1000 represent approximate ranges. An empty field is unknown.
+
 ## Products in this repository
 
 | Product | Code | How it runs | Input | Product page |
 |---|---|---|---|---|
-| Telegram Bulk Activity Check | `tg_active_batch` | Bulk file task | phone number (E.164) | https://tgvalidator.com/products/tg_active_batch |
+| Telegram Bulk Activity Check | `tg_active_batch` | Bulk file task | phone number (E.164) | https://tgvalidator.com/products/tg_active |
 
 ## Telegram Bulk Activity Check (`tg_active_batch`)
 
@@ -94,7 +96,7 @@ curl "https://api.tgvalidator.com/api/v1/bulk-tasks/TASK_ID" \
 
 | Column | Example | Description |
 |---|---|---|
-| `identifier` | 12345678900 | The submitted number as plain digits with the country code, no plus sign or spaces (e.g. 12345678900). |
+| `identifier` | 13055550119 | The submitted number as plain digits with the country code, no plus sign or spaces (e.g. 13055550119). |
 | `registered` | true | Whether the number is registered on Telegram: true or false. When it is not true, every other column in that row is left empty. |
 | `uid` | 1234567890 | Telegram user ID. |
 | `username` | alex_kim | Username, empty when the account has none. |
@@ -160,4 +162,4 @@ Process only identifiers you are authorized to check and follow applicable priva
 
 ---
 
-*Last reviewed: 2026-11-30 · Maintained by TG Validator.*
+*Last reviewed: 2026-12-14 · Maintained by TG Validator.*
